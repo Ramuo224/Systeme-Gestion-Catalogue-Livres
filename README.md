@@ -6,7 +6,7 @@
 👥 *Réalisé et soutenu par **Oumar Keïta** & **Mame Awa Kane***
 
 👉 **[📄 Consulter le rapport complet de soutenance (PDF)](https://github.com/Ramuo224/Systeme-Gestion-Catalogue-Livres/blob/main/Syst%C3%A8me%20de%20gestion%20de%20catalogue%20de%20livre%20(version%20finale).pdf)**  
-📽️ **[Télécharger le support de présentation (PowerPoint)](https://github.com/Ramuo224/Systeme-Gestion-Catalogue-Livres/blob/main/Catalogue%20Livres%20Presentation.pptx)**  
+📽️ **[Télécharger le support de présentation (PowerPoint)](https://github.com/Ramuo224/Systeme-Gestion-Catalogue-Livres/raw/refs/heads/main/Catalogue%20Livres%20Presentation.pptx)**  
 🗄️ **[Télécharger l'application Microsoft Access (.accdb)](https://github.com/Ramuo224/Systeme-Gestion-Catalogue-Livres/blob/main/Gestion_livres.accdb)**
 
 ---
