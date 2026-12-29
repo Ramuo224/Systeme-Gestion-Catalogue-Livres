@@ -5,7 +5,7 @@
 🎓 *Projet de fin d'année — **Licence 1 Big Data** (Dakar Institute of Technology — DIT)*  
 👥 *Réalisé et soutenu par **Oumar Keïta** & **Mame Awa Kane***
 
-👉 **[📄 Consulter le rapport complet de soutenance (PDF)](./Rapport_Projet_Catalogue_Livres.pdf)**  
+👉 **[📄 Consulter le rapport complet de soutenance (PDF)](https://github.com/Ramuo224/Systeme-Gestion-Catalogue-Livres/blob/main/Syst%C3%A8me%20de%20gestion%20de%20catalogue%20de%20livre%20(version%20finale).pdf)**  
 📽️ **[Télécharger le support de présentation (PowerPoint)](./Presentation_Soutenance.pptx)**  
 🗄️ **[Télécharger l'application Microsoft Access (.accdb)](./nom_du_fichier.accdb)**
 
