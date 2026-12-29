@@ -6,7 +6,18 @@
 👥 *Réalisé et soutenu par **Oumar Keïta** & **Mame Awa Kane***
 
 👉 **[📄 Consulter le rapport complet de soutenance (PDF)](./Rapport_Projet_Catalogue_Livres.pdf)**  
-📊 **[📽️ Télécharger le support de présentation (PowerPoint)](./Presentation_Soutenance.pptx)**
+📽️ **[Télécharger le support de présentation (PowerPoint)](./Presentation_Soutenance.pptx)**  
+🗄️ **[Télécharger l'application Microsoft Access (.accdb)](./nom_du_fichier.accdb)**
+
+---
+
+## 🔑 Tester l'application Access (Identifiants de démonstration)
+
+Une fois le fichier `.accdb` ouvert dans Microsoft Access (pensez à cliquer sur **« Activer le contenu »** si une bannière de sécurité apparaît en haut), utilisez le compte administrateur suivant pour déverrouiller le tableau de bord :
+
+| Identifiant | Mot de passe | Accès |
+| :--- | :--- | :--- |
+| **`admin`** | **`admin`** | Accès complet (Tableau de bord, Gestion du catalogue, Requêtes & États) |
 
 ---
 
